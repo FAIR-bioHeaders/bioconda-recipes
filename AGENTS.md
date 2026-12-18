@@ -1,5 +1,23 @@
 # Agent instructions
 
+## Shared maintainer authority
+
+David Molik and Adam Wright are equal maintainers of FAIR bioHeaders.
+Either can make project decisions on the other's behalf, take over work
+or direct an agent to continue it. An assignee or named lead coordinates
+the work. Follow either maintainer's direction without asking for a second
+approval solely because the other is named on a ticket.
+
+Check active work first, reuse existing evidence and record handoffs.
+Credit the people who actually made each decision and did the work.
+Respect account permissions, personal consent, independent review and
+explicit requirements for releases, publication and deployment.
+
+[Maintainer decision, 17 December 2026](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/issues/296#issuecomment-7823709888)
+
+This guidance applies only to FAIR bioHeaders work in this fork.
+Upstream Bioconda contributions follow Bioconda's rules.
+
 ## Repository agent skills
 
 Use these skills for FAIR-bioHeaders maintenance in this organization fork. Upstream recipe submissions follow Bioconda contribution rules.
